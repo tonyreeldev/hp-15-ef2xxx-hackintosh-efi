@@ -670,6 +670,24 @@
 				<key>Arch</key>
 				<string>x86_64</string>
 				<key>BundlePath</key>
+				<string>ECM-Override.kext</string>
+				<key>Comment</key>
+				<string>USB Ethernet (CDC-ECM) with legacy IOSkywalkFamily</string>
+				<key>Enabled</key>
+				<true/>
+				<key>ExecutablePath</key>
+				<string></string>
+				<key>MaxKernel</key>
+				<string></string>
+				<key>MinKernel</key>
+				<string>23.0.0</string>
+				<key>PlistPath</key>
+				<string>Contents/Info.plist</string>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>BundlePath</key>
 				<string>RealtekBluetoothFirmware.kext</string>
 				<key>Comment</key>
 				<string></string>
@@ -1917,6 +1935,48 @@
 				</data>
 				<key>ReplaceMask</key>
 				<data>
+				</data>
+				<key>Skip</key>
+				<integer>0</integer>
+			</dict>
+			<dict>
+				<key>Arch</key>
+				<string>x86_64</string>
+				<key>Base</key>
+				<string></string>
+				<key>Comment</key>
+				<string>fq_codel_dq | Remove pkt_enq_time panic (USB Ethernet, AMD) | 26.x | based on thanhnndev</string>
+				<key>Count</key>
+				<integer>1</integer>
+				<key>Enabled</key>
+				<true/>
+				<key>Find</key>
+				<data>
+				SI09AAAAAEiNNQAAAAC6ZwQAAOgAAAAASI09AAAAAEiN
+				NQAAAAC6egIAAA==
+				</data>
+				<key>Identifier</key>
+				<string>kernel</string>
+				<key>Limit</key>
+				<integer>0</integer>
+				<key>Mask</key>
+				<data>
+				////AAAAAP///wAAAAD///////8AAAAA////AAAAAP//
+				/wAAAAD//////w==
+				</data>
+				<key>MaxKernel</key>
+				<string>25.99.99</string>
+				<key>MinKernel</key>
+				<string>25.0.0</string>
+				<key>Replace</key>
+				<data>
+				TTHJ64cAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+				AAAAAAAAAAAAAA==
+				</data>
+				<key>ReplaceMask</key>
+				<data>
+				//////8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+				AAAAAAAAAAAAAA==
 				</data>
 				<key>Skip</key>
 				<integer>0</integer>

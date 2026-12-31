@@ -23,10 +23,12 @@ It is made for this hardware:
 | Works | Does not work | Not tested |
 |---|---|---|
 | Graphics (Metal 3), brightness | Sleep: it never wakes up | SD card reader |
-| Wi-Fi, Bluetooth | AirDrop | Every USB port |
+| Wi-Fi, Bluetooth | AirDrop | |
 | Speakers, headphones, headset microphone | Battery time remaining | |
 | Camera, keyboard, touchpad | | |
 | HDMI video and sound (4K 60 Hz on a TV, mirrored and extended) | | |
+| The three USB ports (two USB-A, one USB-C) at 5 Gb/s | | |
+| USB network adapter (Realtek RTL8153, 1 Gb/s) | | |
 
 The internal microphone also works, but its driver is installed in macOS, not in the EFI: see the [audio guide](https://github.com/tonyreeldev/ryzen-5700u-hackintosh-graphics/blob/main/AUDIO.md).
 
@@ -59,10 +61,11 @@ Apply the two graphics settings in my [graphics guide](https://github.com/tonyre
 - **Security:** this EFI partly disables System Integrity Protection (`csr-active-config` `030A0000`) and uses AMFIPass. The drivers need it.
 - **Boot menu:** it uses OpenCore's plain text menu. My laptop has a theme, and that is the only change besides the serial numbers. I have not booted this exact package.
 - **Wi-Fi:** AirPort_RTW89 0.8.0 hangs macOS on this card when it tries to start AirDrop. The script changes 6 bytes to prevent that.
+- **USB network adapters:** the Wi-Fi driver needs an older `IOSkywalkFamily`, and Apple's driver for these adapters crashes with it. `ECM-Override`, from OpenCore Legacy Patcher, makes macOS use the older driver. On AMD, macOS 26 can then panic with `now >= *pkt_enq_time` when sending data, so I also added a kernel patch, based on [thanhnndev's](https://github.com/thanhnndev/ga403wm-hackintosh). My version uses a longer pattern because the original matches two places in the 26.7.5 kernel. I measured 950–980 Mb/s downloading, but I have only tested it for a short time and the adapter shows errors when uploading. After a macOS update, test the adapter again before relying on it.
 - **Exact files:** `sources.json` lists every download and its SHA-256. The script stops if a file is not the one I tested.
 
 ## Thanks
 
-Acidanthera, Dortania, AMD OSX, ChefKiss, steve12311, FranciumOS, Nguyen12345tt, VoodooI2C, USBToolBox, RattletraPM, 1Revenger1 and lzhoang2801. Each component keeps its own license. My script and notes use the [BSD 3-Clause license](LICENSE).
+Acidanthera, Dortania, AMD OSX, ChefKiss, steve12311, FranciumOS, Nguyen12345tt, VoodooI2C, USBToolBox, RattletraPM, 1Revenger1, thanhnndev and lzhoang2801. Each component keeps its own license. My script and notes use the [BSD 3-Clause license](LICENSE).
 
 Not affiliated with Apple or HP. Use it at your own risk.

@@ -64,6 +64,14 @@
    ]
   },
   {
+   "name": "ECM-Override",
+   "url": "https://raw.githubusercontent.com/dortania/OpenCore-Legacy-Patcher/9317e11009ce9f208e2137665a5f9451629a0972/payloads/Kexts/Misc/ECM-Override-v1.0.0.zip",
+   "sha256": "0e2834809eb86ef4d28269cfc13fdbaf8e191ba35ac2a9ef1f10d52d701999bf",
+   "kexts": [
+    "ECM-Override.kext"
+   ]
+  },
+  {
    "name": "AMFIPass",
    "url": "https://github.com/dortania/OpenCore-Legacy-Patcher/raw/5ef1676043139a0c2962d9cf96f5e49da8b2ff95/payloads/Kexts/Acidanthera/AMFIPass-v1.4.1-RELEASE.zip",
    "sha256": "07b266145906db41f4b13a7938fbb173ea28888cc1fa65f84417f8820adc961e",
@@ -222,6 +230,7 @@
   "OC/Kexts/BrightnessKeys.kext/Contents/MacOS/BrightnessKeys": "f47210181030a6005ccb17c125dbe81b359c2c9fd74c12b99b860b8b5f44a72a",
   "OC/Kexts/ECEnabler.kext/Contents/Info.plist": "88c3779139c880b0621d886eb46ad35200b5db50cd250bd70ab9b0c51a5d0586",
   "OC/Kexts/ECEnabler.kext/Contents/MacOS/ECEnabler": "9ee3c3ea59b95c248d1e7425afe3fe1beaaa666274516e562397932b4bfe43f0",
+  "OC/Kexts/ECM-Override.kext/Contents/Info.plist": "000c9df9b439fa2f66d5d1e76b5f375ecd0ee675f4bd59c9224f4a1688fc8b3c",
   "OC/Kexts/ForgedInvariant.kext/Contents/Info.plist": "dd7f755890aebd6ce938d65f8ba02c4e19bc9bd9f01032e8df22de91efaeb8d4",
   "OC/Kexts/ForgedInvariant.kext/Contents/MacOS/ForgedInvariant": "328beb1265f1fc0c91053fe0308e953f3890ea588183ef2ba7259032ed539f37",
   "OC/Kexts/GenericUSBXHCI.kext/Contents/Info.plist": "b0ab28804443d554b495936ca1405a4421e638b2528c48cfb9853a67b9ff2de6",

@@ -23,10 +23,12 @@ Está hecha para este hardware:
 | Funciona | No funciona | Sin probar |
 |---|---|---|
 | Gráficos (Metal 3), brillo | Reposo: no despierta | Lector de tarjetas SD |
-| WiFi, Bluetooth | AirDrop | Todos los puertos USB |
+| WiFi, Bluetooth | AirDrop | |
 | Altavoces, auriculares y su micrófono | Tiempo restante de batería | |
 | Cámara, teclado, touchpad | | |
 | Imagen y sonido por HDMI (4K a 60 Hz en un televisor, duplicada y extendida) | | |
+| Los tres puertos USB (dos USB-A y un USB-C) a 5 Gb/s | | |
+| Adaptador de red USB (Realtek RTL8153, 1 Gb/s) | | |
 
 El micrófono interno también funciona, pero su driver se instala en macOS, no en la EFI: mira la [guía de audio](https://github.com/tonyreeldev/ryzen-5700u-hackintosh-graphics/blob/main/AUDIO.es.md).
 
@@ -59,10 +61,11 @@ Aplica los dos ajustes gráficos de mi [guía de gráficos](https://github.com/t
 - **Seguridad:** esta EFI desactiva parte de la Protección de Integridad del Sistema (`csr-active-config` `030A0000`) y usa AMFIPass. Los drivers lo necesitan.
 - **Menú de arranque:** usa el menú de texto de OpenCore. Mi portátil tiene un tema, y es el único cambio aparte de los números de serie. No he arrancado este paquete exacto.
 - **WiFi:** AirPort_RTW89 0.8.0 cuelga macOS con esta tarjeta cuando intenta iniciar AirDrop. El script cambia 6 bytes para evitarlo.
+- **Adaptadores de red USB:** el driver de WiFi necesita un `IOSkywalkFamily` antiguo, y el driver de Apple para estos adaptadores se cierra con él. `ECM-Override`, de OpenCore Legacy Patcher, hace que macOS use el driver anterior. Con AMD, macOS 26 puede entonces dar un kernel panic `now >= *pkt_enq_time` al enviar datos, así que añadí también un parche del kernel, basado en el de [thanhnndev](https://github.com/thanhnndev/ga403wm-hackintosh). El mío usa un patrón más largo porque el original coincide en dos sitios del kernel de 26.7.5. Medí 950–980 Mb/s de bajada, pero lo he probado poco tiempo y el adaptador muestra errores al subir datos. Tras actualizar macOS, vuelve a probar el adaptador antes de confiar en él.
 - **Archivos exactos:** `sources.json` lista cada descarga y su SHA-256. El script se detiene si un archivo no es el que yo probé.
 
 ## Gracias
 
-A Acidanthera, Dortania, AMD OSX, ChefKiss, steve12311, FranciumOS, Nguyen12345tt, VoodooI2C, USBToolBox, RattletraPM, 1Revenger1 y lzhoang2801. Cada componente conserva su propia licencia. Mi script y mis notas usan la [licencia BSD de 3 cláusulas](LICENSE).
+A Acidanthera, Dortania, AMD OSX, ChefKiss, steve12311, FranciumOS, Nguyen12345tt, VoodooI2C, USBToolBox, RattletraPM, 1Revenger1, thanhnndev y lzhoang2801. Cada componente conserva su propia licencia. Mi script y mis notas usan la [licencia BSD de 3 cláusulas](LICENSE).
 
 Sin relación con Apple ni HP. Úsala bajo tu responsabilidad.
