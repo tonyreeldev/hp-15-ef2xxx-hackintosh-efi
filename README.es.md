@@ -26,7 +26,7 @@ Está hecha para este hardware:
 | WiFi, Bluetooth | AirDrop | Lector de tarjetas SD |
 | Altavoces, auriculares y su micrófono | Tiempo restante de batería | Todos los puertos USB |
 | Cámara, teclado, touchpad | | |
-| Imagen por HDMI (probada en 4K a 60 Hz en un televisor) | | |
+| Imagen por HDMI (4K a 60 Hz en un televisor, duplicada y extendida) | | |
 
 El micrófono interno también funciona, pero su driver se instala en macOS, no en la EFI: mira la [guía de audio](https://github.com/tonyreeldev/ryzen-5700u-hackintosh-graphics/blob/main/AUDIO.es.md).
 

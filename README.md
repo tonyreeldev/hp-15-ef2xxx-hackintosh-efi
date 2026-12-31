@@ -26,7 +26,7 @@ It is made for this hardware:
 | Wi-Fi, Bluetooth | AirDrop | SD card reader |
 | Speakers, headphones, headset microphone | Battery time remaining | Every USB port |
 | Camera, keyboard, touchpad | | |
-| HDMI video (tested at 4K 60 Hz on a TV) | | |
+| HDMI video (4K 60 Hz on a TV, mirrored and extended) | | |
 
 The internal microphone also works, but its driver is installed in macOS, not in the EFI: see the [audio guide](https://github.com/tonyreeldev/ryzen-5700u-hackintosh-graphics/blob/main/AUDIO.md).
 
