@@ -1,0 +1,306 @@
+{
+ "downloads": [
+  {
+   "name": "OpenCore",
+   "url": "https://github.com/lzhoang2801/OpenCorePkg/releases/download/1.0.9/OpenCore-1.0.9-RELEASE.zip",
+   "sha256": "941538d301d5b7d969018ed70722feb45370dc657fca0df71527e15513ec1262"
+  },
+  {
+   "name": "Lilu",
+   "url": "https://github.com/dortania/build-repo/releases/download/Lilu-05001c3/Lilu-1.7.3-RELEASE.zip",
+   "sha256": "3fd1655c5664032f9b35ccceb8dd7dd4576b126bdbf2efa846b264ddbf014c19",
+   "kexts": [
+    "Lilu.kext"
+   ]
+  },
+  {
+   "name": "VirtualSMC",
+   "url": "https://github.com/dortania/build-repo/releases/download/VirtualSMC-ebea726/VirtualSMC-1.3.9-RELEASE.zip",
+   "sha256": "362025aefa86a2130458475d5cad72cf64e1d67a3f40d5221b7d15ec6a13c523",
+   "kexts": [
+    "VirtualSMC.kext",
+    "SMCBatteryManager.kext",
+    "SMCLightSensor.kext"
+   ]
+  },
+  {
+   "name": "AppleALC",
+   "url": "https://github.com/dortania/build-repo/releases/download/AppleALC-ff01db2/AppleALC-1.9.9-RELEASE.zip",
+   "sha256": "68c13a7712077d6de9978f03361dc31ee762011e0a6b80324ccd74247bc67062",
+   "kexts": [
+    "AppleALC.kext"
+   ]
+  },
+  {
+   "name": "NootedRed",
+   "url": "https://github.com/steve12311/NootedRed/releases/download/v1.0.0-pre-release.4/NootedRed-1.0.0-RELEASE.zip",
+   "sha256": "efb85ec78b41e25cffed840eb607683f970c2346740ec96a397fd4fe98577824",
+   "kexts": [
+    "NootedRed.kext"
+   ]
+  },
+  {
+   "name": "AirPort_RTW89",
+   "url": "https://github.com/FranciumOS-org/AirPort_RTW89/releases/download/v0.8.0-BETA/AirPort_RTW89-0.8.0.zip",
+   "sha256": "4660ca97301f23fc40654d93bee4aaf2605b743a964a46e3091b3a798bdade5c",
+   "kexts": [
+    "AirPort_RTW89.kext"
+   ]
+  },
+  {
+   "name": "IO80211FamilyLegacy",
+   "url": "https://raw.githubusercontent.com/dortania/OpenCore-Legacy-Patcher/c3499abca09fd2c7b51afe8538e491230d5ffb4c/payloads/Kexts/Wifi/IO80211FamilyLegacy-v1.0.0.zip",
+   "sha256": "e681dcc76a2cd2cea4b0ad5f27a3c816055fde3cdccd890dd10a3e2c84e96d93",
+   "kexts": [
+    "IO80211FamilyLegacy.kext"
+   ]
+  },
+  {
+   "name": "IOSkywalkFamily",
+   "url": "https://raw.githubusercontent.com/dortania/OpenCore-Legacy-Patcher/c3499abca09fd2c7b51afe8538e491230d5ffb4c/payloads/Kexts/Wifi/IOSkywalkFamily-v1.2.0.zip",
+   "sha256": "1e12b7ef42f55b39ea54ada97b46331220668b2c48a28656e9875c5145fe2479",
+   "kexts": [
+    "IOSkywalkFamily.kext"
+   ]
+  },
+  {
+   "name": "AMFIPass",
+   "url": "https://github.com/dortania/OpenCore-Legacy-Patcher/raw/5ef1676043139a0c2962d9cf96f5e49da8b2ff95/payloads/Kexts/Acidanthera/AMFIPass-v1.4.1-RELEASE.zip",
+   "sha256": "07b266145906db41f4b13a7938fbb173ea28888cc1fa65f84417f8820adc961e",
+   "kexts": [
+    "AMFIPass.kext"
+   ]
+  },
+  {
+   "name": "RealtekBluetoothFirmware",
+   "url": "https://github.com/Nguyen12345tt/RealtekBluetoothFirmware/releases/download/1.0.2/RealtekBluetoothFirmware-1.0.2-RELEASE.zip",
+   "sha256": "c738f1772eacf5c8bd0053f6065fdeab939c14820944e591063e95d017c870b3",
+   "kexts": [
+    "RealtekBluetoothFirmware.kext"
+   ]
+  },
+  {
+   "name": "BlueToolFixup",
+   "url": "https://github.com/acidanthera/BrcmPatchRAM/releases/download/2.7.2/BrcmPatchRAM-2.7.2-RELEASE.zip",
+   "sha256": "e1c1c55347526d031a8ae2fdd1f52efa3019161e497fb38e1cfa809752f8af21",
+   "kexts": [
+    "BlueToolFixup.kext"
+   ]
+  },
+  {
+   "name": "VoodooI2C",
+   "url": "https://github.com/dortania/build-repo/releases/download/VoodooI2C-f8371ef/release.zip",
+   "sha256": "c2e20945e686a4ee14b318db213970b153c1025cc1d7f72a54394a422a2413c6",
+   "kexts": [
+    "VoodooI2C.kext",
+    "VoodooI2CHID.kext"
+   ]
+  },
+  {
+   "name": "VoodooPS2",
+   "url": "https://github.com/dortania/build-repo/releases/download/VoodooPS2-7eab4a3/VoodooPS2Controller-2.3.8-RELEASE.zip",
+   "sha256": "4008968674f0fae549c656d9f55af3e689e0b335cb33b4484bf94ab237357016",
+   "kexts": [
+    "VoodooPS2Controller.kext"
+   ]
+  },
+  {
+   "name": "BrightnessKeys",
+   "url": "https://github.com/dortania/build-repo/releases/download/BrightnessKeys-37bdf47/BrightnessKeys-1.0.4-RELEASE.zip",
+   "sha256": "8fc2be5041801cc4fbf481153034b975ed18e02af312d6316531ee859f764126",
+   "kexts": [
+    "BrightnessKeys.kext"
+   ]
+  },
+  {
+   "name": "ECEnabler",
+   "url": "https://github.com/dortania/build-repo/releases/download/ECEnabler-29dcde7/ECEnabler-1.0.6-RELEASE.zip",
+   "sha256": "35bfa75eb35eab48b3fe0788271b4be8ba5521d09c793324c762ff88b3041e64",
+   "kexts": [
+    "ECEnabler.kext"
+   ]
+  },
+  {
+   "name": "NVMeFix",
+   "url": "https://github.com/dortania/build-repo/releases/download/NVMeFix-de71dd7/NVMeFix-1.1.4-RELEASE.zip",
+   "sha256": "f9d04f2cf90211093baf9f0ed6c47adf9d92eb682d687084d2f1a948ad285e4c",
+   "kexts": [
+    "NVMeFix.kext"
+   ]
+  },
+  {
+   "name": "RestrictEvents",
+   "url": "https://github.com/dortania/build-repo/releases/download/RestrictEvents-9265e78/RestrictEvents-1.1.7-RELEASE.zip",
+   "sha256": "e5a8c15adeba9251be2709899214fe7fd847f6d38fca6c09adb65e9b2af64f0a",
+   "kexts": [
+    "RestrictEvents.kext"
+   ]
+  },
+  {
+   "name": "ForgedInvariant",
+   "url": "https://github.com/ChefKissInc/ForgedInvariant/releases/download/v1.5.0/ForgedInvariant-1.5.0-RELEASE.zip",
+   "sha256": "e684d3bf4c8a10e2b5e1d42ac5c9760e26ed2add8e40e319f3951ea8d41b04c7",
+   "kexts": [
+    "ForgedInvariant.kext"
+   ]
+  },
+  {
+   "name": "AppleMCEReporterDisabler",
+   "url": "https://github.com/acidanthera/bugtracker/files/3703498/AppleMCEReporterDisabler.kext.zip",
+   "sha256": "470417c4958dd6ecb982182140a6b76cf85f847c15f1b0f6f59617d5abcc5f76",
+   "kexts": [
+    "AppleMCEReporterDisabler.kext"
+   ]
+  },
+  {
+   "name": "GenericUSBXHCI",
+   "url": "https://github.com/RattletraPM/GUX-RyzenXHCIFix/releases/download/v1.3.0b1-ryzenxhcifix/GenericUSBXHCI.kext.zip",
+   "sha256": "2a97459605c13af889ad9e35d23ca520a0debd24e4fb1155b029753548d85b3d",
+   "kexts": [
+    "GenericUSBXHCI.kext"
+   ]
+  },
+  {
+   "name": "USBToolBox",
+   "url": "https://github.com/USBToolBox/kext/releases/download/1.2.0/USBToolBox-1.2.0-RELEASE.zip",
+   "sha256": "c315a3a5acfd496dd97d0d19b4fbd1d487103d2fd541c5651583d4c9cebcfe07",
+   "kexts": [
+    "USBToolBox.kext"
+   ]
+  },
+  {
+   "name": "HfsPlus.efi",
+   "url": "https://github.com/acidanthera/OcBinaryData/raw/c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Drivers/HfsPlus.efi",
+   "sha256": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f",
+   "driver": "HfsPlus.efi"
+  },
+  {
+   "name": "apfs_aligned.efi",
+   "url": "https://github.com/acidanthera/OcBinaryData/raw/c97da35bc2e0f3905c70a99c9e0ff22435cbf0a7/Drivers/apfs_aligned.efi",
+   "sha256": "1663fa54103cf808b45fda3f0385626d1f1899a9ed8258d21a827db4426ed408",
+   "driver": "apfs_aligned.efi"
+  }
+ ],
+ "files": {
+  "BOOT/BOOTx64.efi": "d0163dfbe5d2ea46aececd7d7349acfa5b75dfed2993e8489816f3dda71914c8",
+  "OC/ACPI/SSDT-ALS0.aml": "ed4a1ad31606251b7b3359b58ec6567aeb82aa8a23c105d731298e690c34b029",
+  "OC/ACPI/SSDT-EC.aml": "be44f11a8159c2b36778a8bcad42043c48b545145b713647e2587803b5a3ded4",
+  "OC/ACPI/SSDT-PLUG-ALT.aml": "2084b3e56ec85c803351c9c2c4788d6caecd21a0de3922ed6f9efaddcc6f2150",
+  "OC/ACPI/SSDT-PNLF.aml": "f19713b0a57a039be135b5fb5d7093bd83c36d65f2f947d918030b24d5524002",
+  "OC/ACPI/SSDT-RTCAWAC.aml": "fa7f12ac2eb918e53579de8c0138e4c6935425b6597f466d8e854d1f45ecf753",
+  "OC/ACPI/SSDT-USB-Reset.aml": "a132859399d55188d4d5b86f9b3b792987faaef706c2da0573422943c3364803",
+  "OC/ACPI/SSDT-USBX.aml": "50c16d11aa5907c91bf88f551cb195c8d18db6dd5599007176cd3f03e4d0baca",
+  "OC/ACPI/SSDT-XOSI.aml": "800f52a7f4bb0b2ff198844dd16b4bbd42d89dec20116c80845d1cfafcc4b00f",
+  "OC/Drivers/HfsPlus.efi": "a55b5fff36578864ba6792c4c6369c71f6f35b61dd5a853ddf8583cd36c31d8f",
+  "OC/Drivers/OpenRuntime.efi": "c67be56660047237360df5eb7f080a2b13129d68e829bee9ad0230e45d516be8",
+  "OC/Drivers/ResetNvramEntry.efi": "3c34cd3a6cdfbbaf9c548c59058e9537dbd527f8e9b82261153386e49329879d",
+  "OC/Drivers/apfs_aligned.efi": "1663fa54103cf808b45fda3f0385626d1f1899a9ed8258d21a827db4426ed408",
+  "OC/Kexts/AMFIPass.kext/Contents/Info.plist": "eb3fda04c0e8c8ce0ef4cfc984dcfb771db6aee476d379bd4bc3b7a74a00e4e9",
+  "OC/Kexts/AMFIPass.kext/Contents/MacOS/AMFIPass": "4c35bc196d35c69b5f9dca83fe733801211c7828716f51585c7f5450039ca884",
+  "OC/Kexts/AMFIPass.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/Info.plist": "4bf68b4126a3c7f91eb966291ef182691fbed39e6331265677b0052c9c6091d2",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/MacOS/AirPort_RTW89": "42fb89b6f9f777b0309377df92b5be09905d8d8996a08b26163843677410429a",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/PlugIns/AirPortRTW89Front.kext/Contents/Info.plist": "23be4bcf7776991217f4237d0eaf34e87e20b3b48c39ced89b9dbb4870c5c721",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/PlugIns/AirPortRTW89Front.kext/Contents/MacOS/AirPortRTW89Front": "dcfa0a25f2e9e075b47431436732412b92feedf61e3d24153e978654cb37e410",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/PlugIns/AirPortRTW89Front.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/PlugIns/OwlyAirLinkBridge.kext/Contents/Info.plist": "5192b409307e64ffd56063a534d6526f5463a908611d9ba6ea81ab7addaee6f0",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/PlugIns/OwlyAirLinkBridge.kext/Contents/MacOS/OwlyAirLinkBridge": "30ed924279130be1d769a9bdfb3353c58c1573b4043cbf0bd4fbcfdbd4dbf42d",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/PlugIns/OwlyAirLinkBridge.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/Resources/COMMIT": "1260cf0001cd81e47314b3d2490dbbbeea083f63c3be30598bf93eaec0698fc7",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/Resources/CREDITS-RTLAirLink.md": "2bf9080100e61257563a218c8abddb6416f65a42e721bc2e6ac8b7ce2b5593ca",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/Resources/CREDITS.md": "29418fe8d74900dc6e45622a591dc7c24b257b13bf384df37217f8b5d8dd3311",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/Resources/LICENCE.rtlwifi_firmware.txt": "a61351665b4f264f6c631364f85b907d8f8f41f8b369533ef4021765f9f3b62e",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/Resources/LICENSE": "8780e78a1a737e127f25a65f6d95269bffd36158dc261114de7859b490bfc5aa",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/Resources/LICENSE-Lilu.txt": "74c3ca48189b796b0d262866e67de8efba77a71516667ce68dc3a8f13c2a3c57",
+  "OC/Kexts/AirPort_RTW89.kext/Contents/_CodeSignature/CodeResources": "61cd75e42710a574086ab6c47a952ee40826b7d16ea3bec3faa0bbd36714eae1",
+  "OC/Kexts/AppleALC.kext/Contents/Info.plist": "e8735de5d1ae4baeb7c275dfbbd554d6cdc04d962c99e8e1fc4247f9bcff7984",
+  "OC/Kexts/AppleALC.kext/Contents/MacOS/AppleALC": "21d5ffbf515aba5f9cacf48c0d4bd0b11189cb844133f696f027fd5d7998e9dd",
+  "OC/Kexts/AppleMCEReporterDisabler.kext/Contents/Info.plist": "597ee9b2c34ef29bc6b9c2774c2e0c41e2a7847e6a99bdad595072c0961f4253",
+  "OC/Kexts/BlueToolFixup.kext/Contents/Info.plist": "a0fcdb909add9c5201f1b188f0a8a70ded80a29f29b9b8a74960cc2aff8ed85a",
+  "OC/Kexts/BlueToolFixup.kext/Contents/MacOS/BlueToolFixup": "f3244382a43866138ff449b14f1e54fb069ad3e4b14cbc753858650efdbbce52",
+  "OC/Kexts/BrightnessKeys.kext/Contents/Info.plist": "f055eb6f0caff1a8c4ccbdccf337a0a177b751050fb0ad4dda3d750d0b1f6d62",
+  "OC/Kexts/BrightnessKeys.kext/Contents/MacOS/BrightnessKeys": "f47210181030a6005ccb17c125dbe81b359c2c9fd74c12b99b860b8b5f44a72a",
+  "OC/Kexts/ECEnabler.kext/Contents/Info.plist": "88c3779139c880b0621d886eb46ad35200b5db50cd250bd70ab9b0c51a5d0586",
+  "OC/Kexts/ECEnabler.kext/Contents/MacOS/ECEnabler": "9ee3c3ea59b95c248d1e7425afe3fe1beaaa666274516e562397932b4bfe43f0",
+  "OC/Kexts/ForgedInvariant.kext/Contents/Info.plist": "dd7f755890aebd6ce938d65f8ba02c4e19bc9bd9f01032e8df22de91efaeb8d4",
+  "OC/Kexts/ForgedInvariant.kext/Contents/MacOS/ForgedInvariant": "328beb1265f1fc0c91053fe0308e953f3890ea588183ef2ba7259032ed539f37",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Info.plist": "b0ab28804443d554b495936ca1405a4421e638b2528c48cfb9853a67b9ff2de6",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/MacOS/GenericUSBXHCI": "f5baefe1705899c8e62f1b7e6b24f5c8ffb3b6b86665f0cd9fe3b4ef0293acfb",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBBus.h": "817cd84075c0e4128d24903a0758e3e375d89e9bac72f4264e1aba7b1c106927",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBCommand.h": "d5cdecf4a90823d393a9743de509765f0fafd1144c38eef03ec4c5a8a4b1342a",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBController.h": "d4b77a26eba480f91fc1524dd11ebea62b0450074da01cddfdd8448537cc08bc",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBControllerListElement.h": "ad1435771cf5d91a99b58437848ccc184d9358256a669922218398c8fa0ee07e",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBControllerV2.h": "e791daae50c069a20485486026e55058e89acda03c40a2faf4ac8b8e71958171",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBControllerV3.h": "ed80817f428629ad04300daaae546bec09518d0ac8311ad53d247885c289b220",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBDevice.h": "a7a38bb595f783cb2b2e8f2987f7ef7940f320ef9bb76c66fa5841791190e7ac",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBHubDevice.h": "0194d7e25ba48f358032971ad543a8f3d6c10e6c1b23d989eab57d34404d07ea",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBHubPolicyMaker.h": "199a5ad3e8db8bfda070ddf61035ff9143c7615c49502e8ea1f8325d0f41a9bf",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBInterface.h": "f0f82ebdd6fc5540efcb0d35b0db375329176a6d7bbe5ca0352e866378370e94",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBMassStorageClass.h": "d657569709a25d40a86ffd2bb8e9c0603530f785889b3ba2df2e97a5bee83f4a",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBNub.h": "af41471838d8c4426636e60506bad49daed472e7a5aa68c28cf40834ff4cef7b",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBPipe.h": "ea8e037216189720ba8b2312e31cc38334b0edd24f9bde5dbf368c8ad9b4a921",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBPipeV2.h": "6053328ab08541ff244eecee460757d10313f94c226673cd8e1f4cc420c7cc18",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBRootHubDevice.h": "76348857659f1807cc4ff53f3e01e3e3e9d1de9e81396621deed7bb47fd0491e",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBUserClient.h": "408d6a1b997c977d0555b0482bc9f89517d48b1562912b70c71ffe34170fdd62",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/IOUSBWorkLoop.h": "39592db274f0f5b90830d68c82c08ae18bb61f4cc6a228f169416f1c0c4a5265",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/USB.h": "fb8d4920bd7afd0d1508ee0ce5ef76d046f8c142050122d39f9d9cbb96bf58f9",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/USBHub.h": "e8cce9e93ae34fc5088d0209d4ccf5958f09d34fe8d3903b9690546848279879",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/Resources/IOKit-10.10/USBSpec.h": "8cb53d0b3fb59a63d268cd42b0cbd98526c1d12640e998fdffc102d8806d0006",
+  "OC/Kexts/GenericUSBXHCI.kext/Contents/_CodeSignature/CodeResources": "101942100fbafb9ab273f386d0afc97829007fabed95e32629e990f9aefc8725",
+  "OC/Kexts/IO80211FamilyLegacy.kext/Contents/Info.plist": "e3db7231dce8d4bb5430785ccb6049ef3e329abbac4f6fcbc878a6a3a0792257",
+  "OC/Kexts/IO80211FamilyLegacy.kext/Contents/MacOS/IO80211FamilyLegacy": "ac2dc15b77f8eaf97b71b34c5d0e1b59f862bfeac618396449306e1837e73894",
+  "OC/Kexts/IO80211FamilyLegacy.kext/Contents/PlugIns/AirPortBrcmNIC.kext/Contents/Info.plist": "545db395be05d1fa96c98e00fab1c8cacffa13e5f50ca832b6a5a79516d99514",
+  "OC/Kexts/IO80211FamilyLegacy.kext/Contents/PlugIns/AirPortBrcmNIC.kext/Contents/MacOS/AirPortBrcmNIC": "884e90b27cff151e432bb36275936f57b43e72419e95b51b3ac067d3f2ccd331",
+  "OC/Kexts/IO80211FamilyLegacy.kext/Contents/PlugIns/AirPortBrcmNIC.kext/Contents/_CodeSignature/CodeResources": "71f08f6b787d6691df97fe1a0ad0670ba8d1e37d022422074b4bcd4cfcd84bc5",
+  "OC/Kexts/IO80211FamilyLegacy.kext/Contents/PlugIns/AirPortBrcmNIC.kext/Contents/version.plist": "8e2d967e744d35653ff29269a81cffc2b0aaf5b8ce65aef0886b5e60c798b0e1",
+  "OC/Kexts/IOSkywalkFamily.kext/Contents/Info.plist": "ca6a6329f2a69b6b656dcb6913531c904a28b9452cf267e055e1f8276a8a1bd3",
+  "OC/Kexts/IOSkywalkFamily.kext/Contents/MacOS/IOSkywalkFamily": "0484ecd97d1bdb8759aef72661c196cda4309697eea1945a4a3c4d5e6d7e5e5b",
+  "OC/Kexts/IOSkywalkFamily.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "OC/Kexts/Lilu.kext/Contents/Info.plist": "c35d818b19efeb0c75cf8a38786e24224c73ea720b941d02896b9bbddb370d74",
+  "OC/Kexts/Lilu.kext/Contents/MacOS/Lilu": "5ef86d5b44df5a8dcd12d406830c1bb45acaaec2ddbef3d64d5ac3e158ca2936",
+  "OC/Kexts/NVMeFix.kext/Contents/Info.plist": "497be1345c277df6cd131715e39c12c834ad22237b94a82d50b2039e10549d67",
+  "OC/Kexts/NVMeFix.kext/Contents/MacOS/NVMeFix": "fd6e1047f257dd492ca9636abd36a08569cb5fe3c0b7111d39373fabcb529263",
+  "OC/Kexts/NootedRed.kext/Contents/Info.plist": "f7ab1335debbc2bb29cc40befcc56023f624771fbd3a757abeee566ca8a0f558",
+  "OC/Kexts/NootedRed.kext/Contents/MacOS/NootedRed": "b5d78972c4ec7669b3c1eda7563336c94d05dc79fb2178d13599cced65b9456c",
+  "OC/Kexts/RealtekBluetoothFirmware.kext/Contents/Info.plist": "2383067d9a68920d134e18bc71329af7bf2526c5fd54b3d0e889865415d2f5f2",
+  "OC/Kexts/RealtekBluetoothFirmware.kext/Contents/MacOS/RealtekBluetoothFirmware": "a9bdd0a17586697cab7e5f940a2dd21f6de84021cf9115b62eefab6631dc9d35",
+  "OC/Kexts/RestrictEvents.kext/Contents/Info.plist": "b54d03226e167056264f627e5fc58452ebfa1549f21356eec48e1516ed808484",
+  "OC/Kexts/RestrictEvents.kext/Contents/MacOS/RestrictEvents": "8a244c696234c4ae1dec7c318664c57b685f9d2501e8bb6649ec805b21e9fa3a",
+  "OC/Kexts/SMCBatteryManager.kext/Contents/Info.plist": "cb574efbba6ce898bc11bb98fa00f7df87aab4a257e289aad7483aeb4dfb743d",
+  "OC/Kexts/SMCBatteryManager.kext/Contents/MacOS/SMCBatteryManager": "8bf7346ef9a6cd90ce7fa90f435465ecef5d5e3e801f8a7464aeb804eb666c68",
+  "OC/Kexts/SMCBatteryManager.kext/Contents/Resources/SSDT-BATC.dsl": "e66bbd57e5c6ef0ddbc3a6e51f68fe875d84709b73d4772e1c193269f2a89e4b",
+  "OC/Kexts/SMCLightSensor.kext/Contents/Info.plist": "4bea4e7a033574af054511bc922cd1ddc3ae8f783e6ca12a67a7715dd3830cfb",
+  "OC/Kexts/SMCLightSensor.kext/Contents/MacOS/SMCLightSensor": "f94bb3d5adef1722a4f8b89effb0a716c3b1a558a182dd63a71f02d8f66c6db6",
+  "OC/Kexts/USBToolBox.kext/Contents/Info.plist": "f6095d4d3b026aa05169a71b32313d343ab4ac114a2be667dd64479d6643cab3",
+  "OC/Kexts/USBToolBox.kext/Contents/MacOS/USBToolBox": "c5c8dc205a079ee3f90b7875fb5ff622e4f15d32f29cf519123dab2822c422b7",
+  "OC/Kexts/UTBMap.kext/Contents/Info.plist": "bcab856eda1445412ec3275d7d950ae283f8d4f7603a261871c55ffddf3080ae",
+  "OC/Kexts/VirtualSMC.kext/Contents/Info.plist": "332234697a5353dcbc697ba9d90eef1ec381b1fd72e5134399880eedb00d9e58",
+  "OC/Kexts/VirtualSMC.kext/Contents/MacOS/VirtualSMC": "21413d7868ebbac56d915f4d79808b0da813230b70e05dbf044ba3db6e621197",
+  "OC/Kexts/VoodooI2C.kext/Contents/Info.plist": "a02a30fb2dc0ab837969de00eeaf7b227bc9a0cca91e924dd2430591604265cd",
+  "OC/Kexts/VoodooI2C.kext/Contents/MacOS/VoodooI2C": "b5a8177a116379a8e697df9c762c07734924bfcd2c792615f3b838d5cfe38556",
+  "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/Info.plist": "d36ee876f853018ef886e1e997ee849fa7162072697ff777082ed5cb40c48e21",
+  "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/MacOS/VoodooGPIO": "b2d1f218e6d379343221f2b285d2c55798a057562a2f5982f2bd8f7b9f338343",
+  "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooGPIO.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/Info.plist": "2cb3ea0411d3c49b6a868f5d4d76bdc238b62340bc3015c7dbab9364776bd2ff",
+  "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/MacOS/VoodooI2CServices": "8b8888b8795418705ad47bc02590a017fa122d128edc7e6418add17fec37f3bb",
+  "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooI2CServices.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": "4b613689d908142e19554ffd6a1524dc029ba4e0f3cc2b6a0e03d9d82777264d",
+  "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": "67262333fb9160b16e85c2cf040b6ecb9915eaef68e56ed386d3a55edffffdad",
+  "OC/Kexts/VoodooI2C.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "OC/Kexts/VoodooI2CHID.kext/Contents/Info.plist": "a968984eaeb0caf782c388baf4a05445e8da9214792e72f32859a8b3468cccf4",
+  "OC/Kexts/VoodooI2CHID.kext/Contents/MacOS/VoodooI2CHID": "c80eff98c9b56eb4099df2fbc37a2794d47886545e65e313a695045cbdbb6d8a",
+  "OC/Kexts/VoodooI2CHID.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/Info.plist": "efd52cefc719c8b02cd79586373f6ff9ddb5ba3c6d868badb7bdc5661a7eedae",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/MacOS/VoodooPS2Controller": "be6f3aa9dc88954462e422df78d8d7d129cb91b8fd03c4018ef04cc9f472e8f0",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/Info.plist": "4b613689d908142e19554ffd6a1524dc029ba4e0f3cc2b6a0e03d9d82777264d",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/MacOS/VoodooInput": "960a2b41616ad1a62fa6157e6a99c3d4d20e896b20dd7271ce2c6839cf725e31",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooInput.kext/Contents/_CodeSignature/CodeResources": "6686de10a28a2fe11b36cbb86dcbacc827cfc4ea116b4dabf1845e5aee629e9b",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/Info.plist": "a6be92bf43672c41ba33e5ccc88a1bea7500fc4a9b90f610373973c42457367b",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Keyboard.kext/Contents/MacOS/VoodooPS2Keyboard": "a1e4903278b2028da9fea8feeb911026fb029ed8164d947bd7481245ae86193b",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/Info.plist": "f38bc6fc7971523aa7c23e43536cc5b5ed8bc9a49c729673bab9b136634ef294",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Mouse.kext/Contents/MacOS/VoodooPS2Mouse": "075be10067839c38366da4f8864a87506e0c5d0305f98e540cd30e6da9adacab",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/Info.plist": "0085ac2f31668cc074a2eb984174b7e787029d044be3ac17003b0e4de8df36d7",
+  "OC/Kexts/VoodooPS2Controller.kext/Contents/PlugIns/VoodooPS2Trackpad.kext/Contents/MacOS/VoodooPS2Trackpad": "e42cd2f68ee472829051b1c1f2b503c6db33c006ee4035e5698d104fe3c20049",
+  "OC/OpenCore.efi": "f794cf95fab7b89fe66b0a43afdc057729ea705a612b3363ab3b960f11b550a2"
+ }
+}
