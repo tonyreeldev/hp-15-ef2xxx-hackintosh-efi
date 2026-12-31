@@ -1,5 +1,9 @@
 # Changes / Cambios
 
+## 2026-12-31
+
+- HDMI video tested at 4K 60 Hz; no EFI changes. / Imagen por HDMI probada en 4K a 60 Hz; sin cambios en la EFI.
+
 ## 2026-12-30
 
 - First version: OpenCore 1.0.9, macOS Tahoe 26.7.5. / Primera versión: OpenCore 1.0.9, macOS Tahoe 26.7.5.

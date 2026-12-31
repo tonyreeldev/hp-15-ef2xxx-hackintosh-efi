@@ -22,10 +22,11 @@ It is made for this hardware:
 
 | Works | Does not work | Not tested |
 |---|---|---|
-| Graphics (Metal 3), brightness | Sleep: it never wakes up | HDMI |
+| Graphics (Metal 3), brightness | Sleep: it never wakes up | HDMI sound |
 | Wi-Fi, Bluetooth | AirDrop | SD card reader |
 | Speakers, headphones, headset microphone | Battery time remaining | Every USB port |
 | Camera, keyboard, touchpad | | |
+| HDMI video (tested at 4K 60 Hz on a TV) | | |
 
 The internal microphone also works, but its driver is installed in macOS, not in the EFI: see the [audio guide](https://github.com/tonyreeldev/ryzen-5700u-hackintosh-graphics/blob/main/AUDIO.md).
 
