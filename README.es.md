@@ -22,11 +22,11 @@ Está hecha para este hardware:
 
 | Funciona | No funciona | Sin probar |
 |---|---|---|
-| Gráficos (Metal 3), brillo | Reposo: no despierta | Sonido por HDMI |
-| WiFi, Bluetooth | AirDrop | Lector de tarjetas SD |
-| Altavoces, auriculares y su micrófono | Tiempo restante de batería | Todos los puertos USB |
+| Gráficos (Metal 3), brillo | Reposo: no despierta | Lector de tarjetas SD |
+| WiFi, Bluetooth | AirDrop | Todos los puertos USB |
+| Altavoces, auriculares y su micrófono | Tiempo restante de batería | |
 | Cámara, teclado, touchpad | | |
-| Imagen por HDMI (4K a 60 Hz en un televisor, duplicada y extendida) | | |
+| Imagen y sonido por HDMI (4K a 60 Hz en un televisor, duplicada y extendida) | | |
 
 El micrófono interno también funciona, pero su driver se instala en macOS, no en la EFI: mira la [guía de audio](https://github.com/tonyreeldev/ryzen-5700u-hackintosh-graphics/blob/main/AUDIO.es.md).
 
